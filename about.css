@@ -1,0 +1,218 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.top-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 10px 200px;
+    font-size: 0.9rem;
+}
+.top-left {
+    display: flex;
+    align-items: center;
+}
+.logo {
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-right: 10px;
+}
+.top-left input {
+    padding: 5px;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    font-size: 0.9rem;
+    outline: none;
+}
+.top-right a {
+    margin-left: 15px;
+    text-decoration: none;
+    color: black;
+}
+.top-right a:hover {
+    text-decoration: underline;
+}
+.menu-icon {
+    font-size: 1.2rem;
+    margin-left: 15px;
+    cursor: pointer;
+}
+.bottom-nav {
+    display: flex;
+    justify-content: center;
+    background-color: #eeeeee;
+    padding: 10px 0;
+}
+.bottom-nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: black;
+    font-weight: normal;
+}
+.bottom-nav a.active {
+    font-weight: bold;
+}
+.bottom-nav a:hover {
+    text-decoration: underline;
+}
+.hero {
+    position: relative;
+    width: 100%;
+    height: 450px;
+    overflow: hidden;
+}
+.hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.hero-text {
+    position: absolute;
+    bottom: 40px;
+    width: 100%;
+    text-align: center;
+    color: white;
+}
+.hero-text h1 {
+    font-size: 2.8rem;
+    font-weight: bold;
+    margin: 0;
+}
+.hero-text p {
+    margin-top: 15px;
+    font-size: 1rem;
+    font-weight: bold;
+}
+.intro {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #eeeeee;
+    width: 100%;
+    height: 65%;
+    display: inline;
+}
+.bigline{
+    font-size: 4rem;
+    font-weight: bold;
+    color: darkgray;
+}
+.tagline{
+    color: darkgray;
+    margin-top: -40px;
+    line-height: 140%;
+}
+.films {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    flex-wrap: wrap;
+    padding: 20px;
+    background-color: white;
+    width: 100%;
+    height: 40%;
+}
+.film-card {
+    position: relative;
+    width: 370px;
+    overflow: hidden;
+    cursor: pointer;
+}
+.film-card img {
+    width: 100%;
+    display: block;
+}
+.film-info {
+    position: absolute;
+    bottom: 10px;
+    left: 20px;
+    color: white;
+    text-shadow: 0 2px 5px rgba(0,0,0,0.7);
+    gap:5px;
+}
+.film-info h2 {
+    margin-bottom: 1px;
+    font-size: 1.5rem;
+}
+.film-info p {
+    margin-bottom: 50px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    pointer-events: none;
+}
+.play-icon {
+    font-size: 40px;
+    color: white;
+    opacity: 0.9;
+    margin-bottom: 40px;
+}
+.intros{
+gap: 50px;
+}
+.kino-zurag{
+justify-content: center;
+align-items: center;
+width: 1200px;
+margin-left: 160px;
+height: auto;
+}
+footer {
+background-color: #f4f4f4;
+padding: 30px ;
+display: flex;
+height:70%;
+}
+.footer-top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 1000px;
+    margin-left: 185px;
+}
+.footer-logo {
+    font-weight: bold;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+}
+.social-links a {
+    margin-right: 10px;
+    text-decoration: none;
+    font-size: 1.2rem;
+    color: black;
+    text-decoration: underline;
+}
+.footer-links {
+    font-size: 0.9rem;
+    margin-top: 50px;
+    display: flex;
+    margin-left: 350px;
+    gap: 100px;
+    
+}
+.footer-links a {
+    display: block;
+    margin-bottom: 5px;
+    color: black;
+    text-decoration: none;
+}
+.qr-code {
+    text-align: center;
+    font-size: 0.9rem;
+}
+.qr-code img {
+    width: 100px;
+    margin-top: 5px;
+}
